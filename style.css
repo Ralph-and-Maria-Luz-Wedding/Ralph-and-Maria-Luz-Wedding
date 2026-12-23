@@ -1,0 +1,90 @@
+/* Change the motif colors here */
+:root{--plum:#5b3f6e;--lilac:#c7b0da;--sage:#8fa882;--sage-dark:#56704d;--gold:#b8934a;--ivory:#fbf8f2}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font-family:'Cormorant Garamond',serif;font-size:1.2rem;line-height:1.5;color:#453a4c;text-align:center;
+  background:radial-gradient(circle at 0 20%,#e6dcef 0,transparent 45%),radial-gradient(circle at 100% 55%,#dde7d6 0,transparent 45%),radial-gradient(circle at 10% 85%,#e6dcef 0,transparent 40%),var(--ivory);overflow-x:hidden}
+body.locked{overflow:hidden;height:100vh}
+main{max-width:520px;margin:auto}
+section{position:relative;padding:64px 26px}
+.framed::before,.framed::after{content:"";position:absolute;width:150px;height:150px;background:url(images/floral.svg) center/contain no-repeat;pointer-events:none}
+.framed::before{top:0;left:0}
+.framed::after{bottom:0;right:0;transform:rotate(180deg)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero.framed::before,.hero.framed::after{width:210px;height:210px}
+h1,h2,.mono{font-family:'Great Vibes',cursive;font-weight:400;color:var(--plum)}
+h1{font-size:clamp(3.4rem,17vw,5.2rem);line-height:1.1}
+h1 span{display:block;font-size:.6em;color:var(--gold)}
+h2{font-size:2.8rem;line-height:1.2;margin-bottom:18px}
+h3{font-family:Montserrat,sans-serif;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-dark);margin:30px 0 8px;border-top:1px solid #e3d8ea;padding-top:20px}
+h4{font-style:italic;color:var(--plum);margin-top:10px}
+ul{list-style:none}
+.eyebrow{font-family:Montserrat,sans-serif;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.date{font-size:1.5rem;color:var(--plum)}
+#countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#countdown div{background:#fff;border:1px solid var(--lilac);border-radius:40px 40px 10px 10px;padding:16px 2px}
+#countdown b{display:block;font-size:2rem;color:var(--plum);font-variant-numeric:tabular-nums}
+#countdown small{font:.6rem Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+#liveMsg{font-size:1.5rem;font-style:italic;color:var(--plum)}
+.rings{font-size:3rem;animation:pulse 1.6s ease-in-out infinite}
+.buttons{display:flex;flex-direction:column;gap:12px;align-items:center;margin-top:26px}
+.btn{display:inline-block;font:600 .8rem Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#fff;background:var(--plum);border:1px solid var(--plum);border-radius:40px;padding:15px 28px;cursor:pointer;box-shadow:0 0 18px #d8b35a55}
+.btn.alt{background:transparent;color:var(--plum)}
+.btn:disabled{opacity:.55;cursor:default}
+.photo{display:block;width:100%;border-radius:200px 200px 14px 14px;border:6px solid #fff;box-shadow:0 8px 24px #5b3f6e22;margin:18px 0}
+.zoom{border-radius:14px;cursor:zoom-in}
+.hint{font-style:italic;font-size:1rem;opacity:.75}
+.palette{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0;font:.7rem Montserrat,sans-serif}
+.palette span::before{content:"";display:block;width:52px;height:52px;margin:0 auto 6px;border-radius:50%;background:var(--c);border:3px solid #fff;box-shadow:0 2px 8px #0002}
+#rsvp{background:#fffdf8;border:1px solid var(--lilac);border-radius:18px;margin:30px 14px}
+.icon{width:70px;height:70px;margin:0 auto 14px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:2rem;color:var(--plum)}
+form{position:relative;z-index:1;text-align:left;margin-top:24px}
+label,legend{display:block;font:600 .8rem Montserrat,sans-serif;color:var(--plum);margin:18px 0 8px}
+fieldset{border:0}
+input:not([type=radio]),textarea,.choice{width:100%;font:1.15rem 'Cormorant Garamond',serif;background:#fff;border:1px solid #d9cfe0;border-radius:8px;padding:14px;color:inherit}
+.choice{font-weight:500;margin:0 0 10px;cursor:pointer}
+.choice:has(:checked){border-color:var(--plum);background:#f4eef9}
+input[type=radio]{accent-color:var(--plum);margin-right:8px}
+form .btn{width:100%;margin-top:18px}
+.trap{position:absolute;left:-9999px}
+#status{text-align:center;margin-top:14px;font-style:italic}
+footer{padding:50px 20px 110px}
+.mono{font-size:3rem}
+#musicBtn{position:fixed;right:14px;bottom:14px;z-index:5;background:var(--plum);color:#fff;border:0;border-radius:30px;padding:12px 18px;font:600 .72rem Montserrat,sans-serif;box-shadow:0 4px 14px #0003}
+#lightbox{position:fixed;inset:0;z-index:20;background:#1c1320ee;overflow:auto;display:flex;padding:14px;cursor:zoom-out}
+#lightbox img{max-width:100%;margin:auto}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}
+.reveal.show{opacity:1;transform:none}
+
+/* Opening doors */
+#intro{position:fixed;inset:0;z-index:10;perspective:1400px;overflow:hidden}
+.door{position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(135deg,#fdfaf4,#efe7f3 55%,#e3ebdd);border:2px solid var(--gold);transition:transform 2s cubic-bezier(.6,0,.3,1) .6s}
+.door::before{content:"";position:absolute;inset:14px;border:1px solid var(--gold);border-radius:50vw 0 0 0}
+.door::after{content:"";position:absolute;inset:0;background:url(images/floral.svg) left top/min(46vw,240px) no-repeat}
+.door i{position:absolute;left:0;bottom:0;width:min(46vw,240px);aspect-ratio:1;background:url(images/floral.svg) center/contain;transform:scaleY(-1)}
+.right i{left:auto;right:0;transform:scale(-1)}
+.left{left:0;transform-origin:left}
+.right{right:0;transform-origin:right}
+.right::after{transform:scaleX(-1)}
+.right::before{border-radius:0 50vw 0 0}
+.door{--f:url(images/floral.svg)}
+.door::after{background-image:var(--f),var(--f);background-position:left top,left bottom;background-size:min(46vw,240px);background-repeat:no-repeat}
+#openBtn{position:absolute;left:50%;top:50%;width:150px;height:150px;transform:translate(-50%,-50%);background:none;border:0;cursor:pointer;z-index:2;animation:breathe 2.2s ease-in-out infinite}
+.seal{position:absolute;inset:0;background:url(images/seal.svg) center/contain no-repeat;filter:drop-shadow(0 6px 8px #0004);transition:transform .8s,opacity .8s .3s}
+.seal{display:grid;place-items:center;font:2.3rem 'Great Vibes',cursive;color:#6d4f1f;white-space:nowrap}
+.half-l{clip-path:inset(-20px 50% -20px -20px)}
+.half-r{clip-path:inset(-20px -20px -20px 50%)}
+.tap{position:absolute;top:168px;left:-20px;right:-20px;font:600 .72rem Montserrat,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--plum)}
+.opening .left{transform:rotateY(-105deg)}
+.opening .right{transform:rotateY(105deg)}
+.opening #openBtn{animation:none;pointer-events:none}
+.opening .half-l{transform:translateX(-70px) rotate(-18deg);opacity:0}
+.opening .half-r{transform:translateX(70px) rotate(18deg);opacity:0}
+.opening .tap{opacity:0}
+
+.petal{position:fixed;top:-30px;z-index:15;width:14px;height:18px;background:var(--lilac);border-radius:80% 0 80% 0;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(540deg);opacity:.3}}
+@keyframes breathe{50%{transform:translate(-50%,-50%) scale(1.06)}}
+@keyframes pulse{50%{transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.seal{background-image:url(images/seal.png);color:transparent}
