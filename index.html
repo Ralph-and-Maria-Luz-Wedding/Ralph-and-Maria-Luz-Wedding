@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ralph &amp; Maria Luz | July 29, 2027</title>
+<meta name="description" content="You are invited to the wedding of Ralph and Maria Luz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+<link rel="stylesheet" href="journey.css">
+</head>
+<body class="locked">
+
+<!-- OPENING: garden doors -->
+<div id="intro">
+  <div class="door left"><i></i></div>
+  <div class="door right"><i></i></div>
+  <button id="openBtn" aria-label="Open the invitation">
+    <span class="seal half-l">R &amp; M</span><span class="seal half-r">R &amp; M</span>
+    <span class="tap">Tap to open</span>
+  </button>
+</div>
+
+<button id="musicBtn" hidden>♫ Music On</button>
+<audio id="song" src="music/APO Hiking Society - When I Met You (Official Lyric Video).mp3" loop preload="auto"></audio>
+
+<main>
+  <section class="hero framed">
+    <p class="eyebrow">The Wedding of</p>
+    <h1>Ralph <span>&amp;</span> Maria Luz</h1>
+    <p class="date">Thursday, July 29, 2027<br>4:00 PM</p>
+    <p>Venue 88, General Santos City</p>
+  </section>
+
+  <section id="countdownSection" class="reveal">
+    <h2 id="countTitle">Counting down to forever</h2>
+    <div id="countdown">
+      <div><b id="d">0</b><small>Days</small></div>
+      <div><b id="h">0</b><small>Hours</small></div>
+      <div><b id="m">0</b><small>Minutes</small></div>
+      <div><b id="s">0</b><small>Seconds</small></div>
+    </div>
+    <div id="liveMsg" hidden></div>
+    <div class="buttons" id="calButtons">
+      <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ralph+%26+Maria+Luz+Wedding&amp;dates=20270729T080000Z/20270729T130000Z&amp;location=Venue+88,+Mabuhay+Road,+General+Santos+City&amp;details=We+can't+wait+to+celebrate+with+you!">Add to Google Calendar</a>
+      <a class="btn alt" href="wedding.ics" download>Add to Apple Calendar</a>
+    </div>
+  </section>
+
+  <section id="journey">
+  <i class="bloom tl"></i><i class="bloom tr"></i>
+  <header><h2>Our Journey</h2><p class="names">Ralph &amp; Maria Luz</p></header>
+  <div class="trail">
+    <svg aria-hidden="true">
+      <defs><mask id="drawn" maskUnits="userSpaceOnUse"><path class="reveal-line"/></mask></defs>
+      <path class="dots" mask="url(#drawn)"/>
+      <text class="heart" text-anchor="middle" dominant-baseline="central">♥</text>
+    </svg>
+
+    <article class="stop">
+      <figure><img src="images/begin.webp" alt="Where It All Began"></figure>
+      <div class="story">
+        <h4>Where It All Began</h4>
+        <small>July 24, 2022</small>
+        <small>Our First Meet • Quezon City</small>
+        <p>A simple dinner invite from a friend brought two different worlds together, and sparked love at first sight.</p>
+      </div>
+    </article>
+
+    <article class="stop">
+      <figure><img src="images/mid.webp" alt="First Date &amp; Officially Together"></figure>
+      <div class="story">
+        <h4>First Date &amp; Officially Together</h4>
+        <small>July 29, 2022</small>
+        <p>From our first date to making it official, we knew right away that what we had was real.</p>
+      </div>
+    </article>
+
+    <article class="stop">
+      <figure><img src="images/third.webp" alt="Engaged in Paradise"></figure>
+      <div class="story">
+        <h4>Engaged in Paradise</h4>
+        <small>Boracay • July 11, 2023</small>
+        <p>Our very first trip together became unforgettable when he asked the easiest question to answer: “Yes!”</p>
+      </div>
+    </article>
+
+    <article class="stop finale">
+      <div class="rings2"><span></span><span></span></div>
+      <div class="story">
+        <h4>The Next Chapter: Saying ‘I Do’</h4>
+        <small>Venue 88, General Santos City • July 29, 2027</small>
+        <p>Five years to the day since we became a couple, we become husband and wife.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+  <section class="framed reveal">
+    <h2>Entourage</h2>
+    <h3>Parents of the Bride</h3>
+    <p>Mr. Freddie Avinado<br>Mrs. Luz Gloria Avinado</p>
+    <h3>Parents of the Groom</h3>
+    <p>Capt. Hanz Chris Chandler<br>Mrs. Mary Jane Chandler</p>
+
+    <h3>Principal Sponsors</h3>
+    <ul>
+      <li>Mrs. Florence Prodigo &amp; C/E Norbe Prodigo</li>
+      <li>Mrs. Evangeline Balahay &amp; Roberto Cutar</li>
+      <li>Mary Charisvil Genosas &amp; Fernando Genosas</li>
+      <li>Dave Narciso &amp; Karen Joy Narciso</li>
+    </ul>
+
+    <h3>Secondary Sponsors</h3>
+    <h4>Candle</h4><p>Ma. Lourdes Matin-ao &amp; Kirk Anthony Matin-ao</p>
+    <h4>Veil</h4><p>Myka Karissa Valencia &amp; Aldrin Valencia</p>
+    <h4>Cord</h4><p>Novie Balaba &amp; Desiderio Balaba Jr.</p>
+
+    <h3>Best Man</h3><p>Mr. Freddie Avinado Jr.</p>
+    <h3>Maids of Honor</h3><p>Regen Sansolis<br>Jonelyn Infante</p>
+    <h3>Groomsmen</h3>
+    <p>Freddie Bryan Avinado<br>Japeth Paul Gie Bermoy<br>Christan Gabriel Tabaloc<br>Rodel Cutar</p>
+    <h3>Bridesmaids</h3>
+    <p>Ma. Lucila Avinado<br>Ma. Ericka Avinado<br>Ma. Theresa Avinado<br>Charlene Noya</p>
+
+    <h3>Teen Flower Girls</h3>
+    <p>Mikaela Maria Tabaloc<br>Princess Andrea Matin-ao<br>Princess Saian Avinado<br>Princess Saina Avinado</p>
+
+    <h3>Ceremony Bearers</h3>
+    <h4>Ring Bearer</h4><p>Prince Alsean Avinado</p>
+    <h4>Bible Bearer</h4><p>Ludwig Van Go</p>
+    <h4>Coin Bearer</h4><p>Hart Adriel Cabuello</p>
+    <h4>Reader</h4><p>Freddie Avinado Jr.</p>
+  </section>
+
+  <section class="reveal">
+    <h2>The Venue</h2>
+    <img class="photo" src="images/venue-88.jpg" alt="Venue 88">
+    <p><b>Venue 88</b><br>Mabuhay Road, General Santos City<br><i>Ceremony and reception</i></p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Venue+88+Mabuhay+Road+General+Santos+City">Get Directions</a>
+  </section>
+
+  <section class="reveal">
+    <h2>Attire Guide</h2>
+    <p>Let's celebrate in our wedding colors!</p>
+    <div class="palette">
+      <span style="--c:#d5bde0">Lilac</span><span style="--c:#b7a2c6">Lavender</span><span style="--c:#9aaa85">Sage Green</span>
+      <span style="--c:#c49aa6">Dusty Mauve</span><span style="--c:#e8d8c0">Champagne</span><span style="--c:#d9c7ae">Dusty Beige</span>
+    </div>
+    <p><b>Ladies:</b> formal dress, or trousers with a formal top<br><b>Gentlemen:</b> formal or semi-formal attire</p>
+    <p><b>Parents:</b> formal attire in beige</p>
+    <p class="hint">Tap a photo to enlarge</p>
+    <img class="photo zoom" src="images/GuideGuest.webp" alt="Guest attire guide">
+    <img class="photo zoom" src="images/phoder.webp" alt="Groom parents attire guide">
+    <img class="photo zoom" src="images/GuideBridesParent.webp" alt="Bridesparents attire guide">
+    <img class="photo zoom" src="images/GuideGroomParent.jpeg" alt="Groom parents attire guide">
+  </section>
+
+  <section class="reveal">
+  <h2>Gift Guide</h2>
+  <p class="hint">Tap to enlarge</p>
+  <img class="photo zoom" src="images/gifts.png" alt="Gifts: Your presence is already a gift to us. If you wish to give something, a monetary gift would be greatly appreciated. Thank you! Maria Luz and Ralph">
+</section>
+
+  <section id="rsvp" class="framed reveal">
+    <div class="icon">✉</div>
+    <p class="eyebrow">Your presence means so much</p>
+    <h2>Be part of our forever</h2>
+    <p>Kindly respond by<br><b class="date">July 20, 2027</b></p>
+    <form id="rsvpForm">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" required maxlength="80" placeholder="Enter your full name">
+      <fieldset>
+        <legend>Will you be joining us?</legend>
+        <label class="choice"><input type="radio" name="attending" value="Accepts" required> Joyfully accepts</label>
+        <label class="choice"><input type="radio" name="attending" value="Declines"> Regretfully declines</label>
+      </fieldset>
+      <label for="message">Message to the Couple <i>(optional)</i></label>
+      <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Leave a little love for the couple"></textarea>
+      <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" id="sendBtn">Count Me In</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+
+  <footer><div class="mono">R &amp; M</div><p>With love, Ralph &amp; Maria Luz</p></footer>
+</main>
+
+<div id="lightbox" hidden><img alt="Enlarged attire photo"></div>
+<script src="script.js"></script>
+<script src="extra.js"></script>
+<script src="journey.js"></script>
+<script src="vines.js"></script>
+</body>
+</html>

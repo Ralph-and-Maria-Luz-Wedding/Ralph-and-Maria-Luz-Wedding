@@ -1,0 +1,43 @@
+/* Extra decorations. Remove the two "extra" lines in index.html to undo. */
+
+/* gold arch around the names */
+.hero::after,.hero::before{animation:sway 6s ease-in-out infinite alternate;transform-origin:bottom right}
+.hero::before{transform-origin:top left}
+@keyframes sway{from{rotate:-2deg}to{rotate:3deg}}
+.arch{position:absolute;inset:11% 30px 9%;border:1.5px solid var(--gold);border-radius:300px 300px 20px 20px;pointer-events:none}
+.arch::after{content:"";position:absolute;inset:8px;border:1px solid var(--lilac);border-radius:inherit}
+.hero .eyebrow{margin-top:20px}
+
+/* shimmering names */
+.hero h1{background:linear-gradient(100deg,var(--plum) 40%,#d4a94f 50%,var(--plum) 60%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;padding:0 6px}
+@keyframes shine{to{background-position:-50% 0}}
+
+.scroll{font:600 .65rem Montserrat,sans-serif;letter-spacing:.3em;color:var(--sage-dark);animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{translate:0 8px}}
+
+/* vine dividers */
+.vine{display:block;width:240px;max-width:75%;margin:0 auto}
+
+/* section cards */
+.card{margin:24px 14px;padding:44px 20px;background:#ffffffb8;border:1px solid var(--lilac);border-radius:180px 180px 18px 18px;box-shadow:0 10px 30px #5b3f6e1a,inset 0 0 0 7px #fff,inset 0 0 0 8px #d8c28a}
+.card.framed{padding-top:90px}
+.card h3{border-top:0;background:#eaf0e4;border-radius:30px;padding:8px}
+
+/* countdown */
+#countdown div{box-shadow:0 0 0 3px #fff,0 0 0 4px var(--gold),0 8px 18px #5b3f6e22;animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{to{background:#f3ecf9}}
+
+.btn{transition:transform .2s}
+.btn:active{transform:scale(.95)}
+
+/* drifting petals and sparkles */
+.drift{position:fixed;top:-20px;z-index:4;width:11px;height:14px;border-radius:80% 0;opacity:.7;pointer-events:none;animation:fall linear infinite}
+.spark{position:absolute;color:var(--gold);pointer-events:none;animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0;scale:.4}50%{opacity:1;scale:1}}
+.hero::after{transform-origin:center}
+/* flowers growing on the frame corners */
+.arch{inset:9% 28px;border-radius:14px 190px}
+.hero.framed::before,.hero.framed::after{animation:none;width:210px;height:210px}
+.hero.framed::before{top:calc(9% - 24px);left:4px}
+.hero.framed::after{bottom:calc(9% - 24px);right:4px}
+.hero.framed::before,.hero.framed::after{z-index:2}

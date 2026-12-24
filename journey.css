@@ -1,0 +1,40 @@
+/* ===== OUR JOURNEY ===== */
+#journey{padding:120px 18px 50px;overflow:hidden}
+#journey header h2{font:700 2.1rem 'Cormorant Garamond',serif;letter-spacing:.12em;text-transform:uppercase;color:var(--plum);margin:0;opacity:0;translate:0 24px;transition:opacity .9s,translate .9s}
+#journey .names{font:2.3rem 'Great Vibes',cursive;color:var(--plum);clip-path:inset(-20% 100% -20% 0);transition:clip-path 1.8s .7s ease-in-out}
+#journey.go header h2{opacity:1;translate:0}
+#journey.go .names{clip-path:inset(-20% -5% -20% 0)}
+
+/* flowers that grow from the corners */
+.bloom{position:absolute;top:0;width:130px;height:130px;background:url(images/floral.svg) center/contain no-repeat;clip-path:circle(0 at 0 0);scale:.6;transform-origin:0 0;transition:clip-path 2.4s ease-out,scale 2.4s ease-out}
+.bloom.tl{left:0}
+.bloom.tr{right:0;transform:scaleX(-1)}
+#journey.go .bloom{clip-path:circle(150% at 0 0);scale:1}
+
+.trail{position:relative;padding-top:40px}
+.trail svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.dots{fill:none;stroke:#8fa882;stroke-width:3;stroke-dasharray:2 10;stroke-linecap:round}
+.reveal-line{fill:none;stroke:#fff;stroke-width:12}
+.heart{fill:#a7779d;font-size:26px;transition:opacity .3s}
+
+.stop{margin-bottom:56px;opacity:0;translate:0 40px;transition:opacity 1s,translate 1s}
+.stop.show{opacity:1;translate:0}
+.stop figure,.stop .story,.rings2{position:relative;z-index:1}
+.stop figure{width:82%;background:#fff;padding:9px;box-shadow:0 10px 24px #5b3f6e26}
+.stop figure::after{content:"";position:absolute;inset:4px;border:1px solid var(--gold);pointer-events:none}
+.stop img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.stop .story{width:82%;margin-top:14px;padding:12px 14px;background:#fbf8f2ee;border-radius:14px}
+.stop:nth-of-type(even) figure,.stop:nth-of-type(even) .story{margin-left:auto}
+.story h4{font-size:1.45rem;margin:0;line-height:1.2}
+.story small{display:block;color:var(--sage-dark);margin:4px 0 6px}
+.story p{font-size:1.08rem}
+
+/* two rings joining at the end */
+.stop.finale .story{width:100%}
+.rings2{width:120px;height:60px;margin:0 auto}
+.rings2 span{position:absolute;top:6px;width:48px;height:48px;border:4px solid var(--gold);border-radius:50%;transition:left 1.2s .4s,right 1.2s .4s}
+.rings2 span:first-child{left:-20px}
+.rings2 span:last-child{right:-20px}
+.show .rings2 span:first-child{left:22px}
+.show .rings2 span:last-child{right:22px}
+@media (prefers-reduced-motion:reduce){#journey *{transition:none!important}}
